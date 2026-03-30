@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de tareas</title>
+
+    <!--Etiqueta que conecta mi html con otro archivo-->
+     <link rel="stylesheet" href="css/styles.css">
+</head>
+
+
+<body>
+
+    <!--Título principal-->
+    <h1><big>Gestor de tareas personales</big></h1>
+    <p>Aquí podrás agregar tareas que tengas pendientes e igualmente definir su prioridad</p>
+
+    <!--Formulario para agregar las tareas-->
+    <form id="formTarea">
+
+        <!--Aquí se encuentra el título de la tarea-->
+        <label for="tarea">Tarea: </label>
+        <input type="text" id="tarea" name="tarea" placeholder="Ingresa tu tarea" >
+        <span id="errorTarea" class="error"></span>
+
+        <!--Aquí se encuentra la descripción-->
+        <label for="descripcion">Descripción</label>
+        <textarea id="descripcion" name="descripcion" placeholder="Descripción de la tarea" ></textarea>
+        <span id="errorDescripcion" class="error"></span>
+
+        <!--Campo de la fecha -->
+        <label for="fecha">Fecha de vencimiento: </label>
+        <input type="date" name="fecha" id="fecha" placeholder="Ingresa la fecha" >
+        <span id="errorFecha" class="error"></span>
+
+        <!--Campo de prioridad-->
+        <label for="prioridad">Prioridad: </label>
+        <select id="prioridad" >
+            <option value="">Selecciona prioridad</option>
+            <option value="Alta">Alta</option>
+            <option value="Media">Media</option>
+            <option value="Baja">Baja</option>
+        </select>
+
+        <!--Botón-->
+        <button type="submit">Agregar Tarea</button>
+        <button type="reset">Limpiar formulario</button>
+
+    </form>
+
+   
+    <h2><big>Tareas pendientes</big></h2>
+
+    <!--Contenedor vacío donde JS va a insertar las tareas-->
+    <div id="listaTareas"></div> <!--En este caso usamos div como una caja donde JS mete contenido-->
+
+    <footer>
+    <p>Elaborado por <i>José Ángel Reyes Álvarez</i></p>
+    <p>&copy; 2026 | Gestor de Tareas Personales</p>
+    </footer>
+
+    <!--Enlace a JS-->
+    <script src="js/app.js"></script>
+</body>
+</html>
